@@ -7,7 +7,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Development only: never use this key or DEBUG = True on a real server.
 SECRET_KEY = "django-insecure-playground-only"
 DEBUG = False
-ALLOWED_HOSTS = ["localhost", "127.0.0.1"]
+ALLOWED_HOSTS = ["localhost", "127.0.0.1", "it-support-tickets.onrender.com"]
 
 INSTALLED_APPS = [
     "django.contrib.admin",
