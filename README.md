@@ -1,14 +1,85 @@
-# Django Study Notes
+IT Support Tickets — Система регистрации IT-заявок
 
-A Django project (`mysite`) with one app (`notes`): add study notes per course,
-mark them revised, filter by course, and manage everything in Django's admin.
+Описание проекта
 
-- **Run** installs Django (`pip install -r requirements.txt`), creates the SQLite
-  database the first time (`python manage.py migrate`) and starts
-  `python manage.py runserver`. The live preview opens at `localhost:8000`.
-- Saving a file restarts the server, like runserver's reloader.
-- For the admin at `/admin/`, create an account first: stop the server with
-  Ctrl+C, then run `python manage.py createsuperuser`.
-- After changing `notes/models.py`, run `python manage.py makemigrations`
-  and `python manage.py migrate`.
-- `python manage.py shell` opens Python with the project loaded.
+IT Support Tickets — веб-приложение для регистрации и отслеживания технических проблем пользователей.
+
+Система позволяет создавать заявки, указывать описание проблемы, выбирать приоритет и просматривать список зарегистрированных обращений.
+
+Цель проекта
+
+Разработать веб-приложение на Django и разместить его на облачной платформе Render.
+
+Используемые технологии
+
+* Python
+* Django
+* SQLite
+* HTML
+* Gunicorn
+* Render
+* GitHub
+
+Основные функции
+
+1. Создание IT-заявок.
+2. Добавление названия и описания проблемы.
+3. Выбор приоритета заявки:
+    * Низкий
+    * Средний
+    * Высокий
+4. Автоматическое присвоение статуса «Новая».
+5. Просмотр списка заявок.
+6. Логирование событий INFO и WARNING.
+
+Структура проекта
+
+* manage.py — основной файл управления Django.
+* mysite/ — настройки проекта.
+* notes/ — приложение для регистрации IT-заявок.
+* models.py — модель заявки.
+* forms.py — форма создания заявки.
+* views.py — логика приложения и логирование.
+* urls.py — маршруты приложения.
+* admin.py — регистрация модели в административной панели.
+
+Запуск проекта локально
+
+Установить зависимости:
+
+pip install -r requirements.txt
+
+Выполнить миграции:
+
+python manage.py migrate
+
+Запустить сервер:
+
+python manage.py runserver
+
+Открыть в браузере:
+
+http://127.0.0.1:8000/
+
+Размещение проекта
+
+Проект размещён на платформе Render.
+
+Ссылка на приложение:
+
+https://it-support-tickets.onrender.com
+
+Исходный код проекта хранится на GitHub.
+
+Логирование
+
+В проекте настроено логирование:
+
+* INFO — успешное создание заявки.
+* WARNING — ошибки при заполнении формы.
+
+Логи используются для отслеживания событий и диагностики работы приложения.
+
+Результат
+
+Разработано и опубликовано веб-приложение для регистрации IT-заявок. Проверена возможность создания, сохранения и отображения заявок.
