@@ -1,3 +1,4 @@
 Django>=5.2,<7
 # Time zone data: Python in the browser has no system zoneinfo, so Django needs this package.
 tzdata
+gunicorn
